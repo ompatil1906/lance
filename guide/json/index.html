@@ -36,7 +36,7 @@
     <nav class="ld-topnav" aria-label="Sections">
       <a class="ld-toptab" href="../..">Home</a>
       <a class="ld-toptab" href="../../quickstart/">Getting Started</a>
-      <a class="ld-toptab active" href="../read_and_write/">User Guide</a>
+      <a class="ld-toptab active" href="../spark/">User Guide</a>
       <a class="ld-toptab" href="../../format/">Specification</a>
       <a class="ld-toptab" href="../../examples/python/llm_dataset_creation/">Examples</a>
       <a class="ld-toptab" href="../../integrations/">Integrations</a>
@@ -72,57 +72,219 @@
     </button>
     <aside class="ld-sidenav" id="ld-sidenav" aria-label="Section pages">
         
-        <div class="ld-sidenav__group">
-    <div class="ld-sidenav__label">Core Operations</div>
+          <div class="ld-sidenav__group">
+    <div class="ld-sidenav__label">User Guide</div>
       
+    <a href="https://docs.lancedb.com/" target="_blank" rel="noopener">LanceDB <span class="ext">↗</span></a>
+  </div>
+        <div class="ld-sidenav__group">
+    <div class="ld-sidenav__label">Apache Spark</div>
+      
+    <a href="../spark/">Welcome</a>
+      
+    <a href="../spark/install/">Install</a>
+      
+    <a href="../spark/config/">Config</a>
+      
+    <a href="../spark/performance/">Performance</a>
+      
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>Operations</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>DDL</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
+    <a href="../spark/operations/ddl/create-namespace/">CREATE NAMESPACE</a>
+        
+    <a href="../spark/operations/ddl/drop-namespace/">DROP NAMESPACE</a>
+        
+    <a href="../spark/operations/ddl/show-namespaces/">SHOW NAMESPACES</a>
+        
+    <a href="../spark/operations/ddl/describe-namespace/">DESCRIBE NAMESPACE</a>
+        
+    <a href="../spark/operations/ddl/create-table/">CREATE TABLE</a>
+        
+    <a href="../spark/operations/ddl/show-tables/">SHOW TABLES</a>
+        
+    <a href="../spark/operations/ddl/describe-table/">DESCRIBE TABLE</a>
+        
+    <a href="../spark/operations/ddl/alter-table/">ALTER TABLE</a>
+        
+    <a href="../spark/operations/ddl/set-unenforced-primary-key/">SET UNENFORCED PRIMARY KEY</a>
+        
+    <a href="../spark/operations/ddl/show-tblproperties/">SHOW TBLPROPERTIES</a>
+        
+    <a href="../spark/operations/ddl/drop-table/">DROP TABLE</a>
+        
+    <a href="../spark/operations/ddl/create-index/">CREATE INDEX</a>
+        
+    <a href="../spark/operations/ddl/drop-index/">DROP INDEX</a>
+        
+    <a href="../spark/operations/ddl/refresh-index/">REFRESH INDEX</a>
+        
+    <a href="../spark/operations/ddl/show-indexes/">SHOW INDEXES</a>
+        
+    <a href="../spark/operations/ddl/optimize-index/">OPTIMIZE INDEX</a>
+        
+    <a href="../spark/operations/ddl/create-branch/">CREATE BRANCH</a>
+        
+    <a href="../spark/operations/ddl/drop-branch/">DROP BRANCH</a>
+        
+    <a href="../spark/operations/ddl/show-branches/">SHOW BRANCHES</a>
+        
+    <a href="../spark/operations/ddl/create-tag/">CREATE TAG</a>
+        
+    <a href="../spark/operations/ddl/drop-tag/">DROP TAG</a>
+        
+    <a href="../spark/operations/ddl/show-tags/">SHOW TAGS</a>
+        
+    <a href="../spark/operations/ddl/optimize/">OPTIMIZE</a>
+        
+    <a href="../spark/operations/ddl/vacuum/">VACUUM</a>
+      </div>
+    </details>
+        
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>DQL</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
+    <a href="../spark/operations/dql/select/">SELECT</a>
+        
+    <a href="../spark/operations/dql/fts/">Full-Text Search</a>
+        
+    <a href="../spark/operations/dql/vector-search/">VECTOR_SEARCH</a>
+        
+    <a href="../spark/operations/dql/search/">SEARCH</a>
+        
+    <a href="../spark/operations/dql/hybrid-search/">HYBRID_SEARCH</a>
+      </div>
+    </details>
+        
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>DML</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
+    <a href="../spark/operations/dml/insert-into/">INSERT INTO</a>
+        
+    <a href="../spark/operations/dml/insert-overwrite/">INSERT OVERWRITE</a>
+        
+    <a href="../spark/operations/dml/update/">UPDATE SET</a>
+        
+    <a href="../spark/operations/dml/delete/">DELETE FROM</a>
+        
+    <a href="../spark/operations/dml/add-columns/">ADD COLUMNS FROM</a>
+        
+    <a href="../spark/operations/dml/update-columns/">UPDATE COLUMNS FROM</a>
+      </div>
+    </details>
+      </div>
+    </details>
+      
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>Vendors</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
+    <a href="../spark/vendors/databricks/">Databricks</a>
+      </div>
+    </details>
+  </div>
+        <div class="ld-sidenav__group">
+    <div class="ld-sidenav__label">PyLance</div>
+      
+    <details class="ld-sidenav__sub" open="open">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>Core Operations</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
     <a href="../read_and_write/">Read and Write</a>
-      
+        
     <a href="../data_types/">Data Types</a>
-      
+        
     <a href="../row_ids/">Stable Row IDs and Lineage</a>
-      
+        
     <a href="../blob/">Blob API</a>
-      
+        
     <a class="active" href="./">JSON Support</a>
-      
+        
     <a href="../data_evolution/">Data Evolution</a>
-      
+        
     <a href="../tags_and_branches/">Tags and Branches</a>
-  </div>
-        <div class="ld-sidenav__group">
-    <div class="ld-sidenav__label">Indexing and Search</div>
+      </div>
+    </details>
       
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>Indexing and Search</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
     <a href="../indexing/">Overview</a>
-      
+        
     <a href="../scalar_indexing/">Scalar Indexes</a>
-      
+        
     <a href="../full_text_search/">Full-Text Search</a>
-      
+        
     <a href="../vector_search/">Vector Search</a>
-      
+        
     <a href="../tokenizer/">Tokenizers</a>
-  </div>
-        <div class="ld-sidenav__group">
-    <div class="ld-sidenav__label">Production and Maintenance</div>
+      </div>
+    </details>
       
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>Production and Maintenance</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
     <a href="../object_store/">Object Store Configuration</a>
-      
+        
     <a href="../performance/">Performance Guide</a>
-      
+        
     <a href="../observability/">Observability</a>
-      
+        
     <a href="../update_join/">Update Join Strategies</a>
-  </div>
-        <div class="ld-sidenav__group">
-    <div class="ld-sidenav__label">Advanced and Distributed</div>
+        
+    <a href="../compaction/">Compaction Algorithm</a>
+      </div>
+    </details>
       
+    <details class="ld-sidenav__sub">
+      <summary class="ld-sidenav__sub-toggle">
+        <span>Advanced and Distributed</span>
+        <svg class="ld-sidenav__chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </summary>
+      <div class="ld-sidenav__sub-items">
+        
     <a href="../distributed_write/">Distributed Write</a>
-      
+        
     <a href="../distributed_indexing/">Distributed Indexing</a>
-      
+        
     <a href="../arrays/">Extension Arrays</a>
-      
+        
     <a href="../migration/">Migration Guide</a>
+      </div>
+    </details>
   </div>
     </aside>
 
@@ -130,6 +292,7 @@
       <div class="ld-crumbs">
         <span>Docs</span>
         <span>/</span><span>User Guide</span>
+        <span>/</span><span>PyLance</span>
         <span>/</span><span>Core Operations</span>
         <span>/</span><b>JSON Support</b>
       </div>
@@ -159,7 +322,7 @@
 </ul>
 <p>When you read JSON data back from Lance, it's automatically converted to Arrow's JSON type for seamless integration with your data processing pipelines.</p>
 <h2 id="json-functions">JSON Functions<a class="headerlink" href="#json-functions" title="Permanent link">&para;</a></h2>
-<p>Lance provides a comprehensive set of JSON functions for querying and filtering JSON data. These functions can be used in filter expressions with methods like <code>to_table()</code>, <code>scanner()</code>, and SQL queries through DataFusion integration.</p>
+<p>Lance provides a comprehensive set of JSON functions for querying and filtering JSON data. These functions can be used in both filter and projection expressions with methods like <code>to_table()</code>, <code>scanner()</code>, and SQL queries through DataFusion integration.</p>
 <h3 id="data-access-functions">Data Access Functions<a class="headerlink" href="#data-access-functions" title="Permanent link">&para;</a></h3>
 <h4 id="json_extract">json_extract<a class="headerlink" href="#json_extract" title="Permanent link">&para;</a></h4>
 <p>Extracts a value from JSON using JSONPath syntax.</p>
@@ -177,6 +340,9 @@
 <p><code>json_extract</code> returns values in JSON format. String values include quotes (e.g., <code>"Alice"</code>), 
 numbers are returned as-is (e.g., <code>30</code>), and booleans as <code>true</code>/<code>false</code>.</p>
 </div>
+<p>Filter and projection expressions also accept <code>data.user.name</code> and
+<code>data['user']['name']</code> as shorthand for <code>json_extract(data, '$.user.name')</code>.
+SQL queries (<code>dataset.sql()</code>) and array positions still need <code>json_extract</code>.</p>
 <h4 id="json_get">json_get<a class="headerlink" href="#json_get" title="Permanent link">&para;</a></h4>
 <p>Retrieves a field or array element from JSON, returning it as JSONB for further processing.</p>
 <p><strong>Syntax:</strong> <code>json_get(json_column, key_or_index)</code></p>
@@ -481,6 +647,50 @@ index shown above and query with <code>json_get_*</code> or <code>json_extract</
 </span><span id="__span-15-21"><a id="__codelineno-15-21" name="__codelineno-15-21" href="#__codelineno-15-21"></a>    <span class="nb">filter</span><span class="o">=</span><span class="s2">"json_array_length(data, '$.tags') &gt; 3"</span>
 </span><span id="__span-15-22"><a id="__codelineno-15-22" name="__codelineno-15-22" href="#__codelineno-15-22"></a><span class="p">)</span>
 </span></code></pre></div>
+<h3 id="projecting-json-fields">Projecting JSON Fields<a class="headerlink" href="#projecting-json-fields" title="Permanent link">&para;</a></h3>
+<p>You can use JSON functions in the <code>columns</code> dictionary of <code>to_table()</code> or <code>scanner()</code> to project extracted fields as output columns, optionally combined with a <code>filter</code>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">lance</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pa</span>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="n">records</span> <span class="o">=</span> <span class="n">pa</span><span class="o">.</span><span class="n">table</span><span class="p">({</span>
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>    <span class="s2">"id"</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">],</span>
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>    <span class="s2">"data"</span><span class="p">:</span> <span class="n">pa</span><span class="o">.</span><span class="n">array</span><span class="p">([</span>
+</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>        <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">({</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"age"</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span> <span class="s2">"user"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"city"</span><span class="p">:</span> <span class="s2">"New York"</span><span class="p">}}),</span>
+</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a>        <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">({</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Bob"</span><span class="p">,</span> <span class="s2">"age"</span><span class="p">:</span> <span class="mi">25</span><span class="p">,</span> <span class="s2">"user"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"city"</span><span class="p">:</span> <span class="s2">"London"</span><span class="p">}}),</span>
+</span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a>        <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">({</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Carol"</span><span class="p">,</span> <span class="s2">"age"</span><span class="p">:</span> <span class="mi">35</span><span class="p">,</span> <span class="s2">"user"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"city"</span><span class="p">:</span> <span class="s2">"Tokyo"</span><span class="p">}}),</span>
+</span><span id="__span-16-11"><a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a>    <span class="p">],</span> <span class="nb">type</span><span class="o">=</span><span class="n">pa</span><span class="o">.</span><span class="n">json_</span><span class="p">()),</span>
+</span><span id="__span-16-12"><a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a><span class="p">})</span>
+</span><span id="__span-16-13"><a id="__codelineno-16-13" name="__codelineno-16-13" href="#__codelineno-16-13"></a>
+</span><span id="__span-16-14"><a id="__codelineno-16-14" name="__codelineno-16-14" href="#__codelineno-16-14"></a><span class="n">lance</span><span class="o">.</span><span class="n">write_dataset</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="s2">"people.lance"</span><span class="p">)</span>
+</span><span id="__span-16-15"><a id="__codelineno-16-15" name="__codelineno-16-15" href="#__codelineno-16-15"></a><span class="n">dataset</span> <span class="o">=</span> <span class="n">lance</span><span class="o">.</span><span class="n">dataset</span><span class="p">(</span><span class="s2">"people.lance"</span><span class="p">)</span>
+</span><span id="__span-16-16"><a id="__codelineno-16-16" name="__codelineno-16-16" href="#__codelineno-16-16"></a>
+</span><span id="__span-16-17"><a id="__codelineno-16-17" name="__codelineno-16-17" href="#__codelineno-16-17"></a><span class="c1"># Project typed fields using json_get_* and json_extract_*</span>
+</span><span id="__span-16-18"><a id="__codelineno-16-18" name="__codelineno-16-18" href="#__codelineno-16-18"></a><span class="n">result</span> <span class="o">=</span> <span class="n">dataset</span><span class="o">.</span><span class="n">to_table</span><span class="p">(</span>
+</span><span id="__span-16-19"><a id="__codelineno-16-19" name="__codelineno-16-19" href="#__codelineno-16-19"></a>    <span class="n">columns</span><span class="o">=</span><span class="p">{</span>
+</span><span id="__span-16-20"><a id="__codelineno-16-20" name="__codelineno-16-20" href="#__codelineno-16-20"></a>        <span class="s2">"id"</span><span class="p">:</span> <span class="s2">"id"</span><span class="p">,</span>
+</span><span id="__span-16-21"><a id="__codelineno-16-21" name="__codelineno-16-21" href="#__codelineno-16-21"></a>        <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"json_get_string(data, 'name')"</span><span class="p">,</span>
+</span><span id="__span-16-22"><a id="__codelineno-16-22" name="__codelineno-16-22" href="#__codelineno-16-22"></a>        <span class="s2">"age"</span><span class="p">:</span> <span class="s2">"json_get_int(data, 'age')"</span><span class="p">,</span>
+</span><span id="__span-16-23"><a id="__codelineno-16-23" name="__codelineno-16-23" href="#__codelineno-16-23"></a>        <span class="s2">"city"</span><span class="p">:</span> <span class="s2">"json_extract_string(data, '$.user.city')"</span><span class="p">,</span>
+</span><span id="__span-16-24"><a id="__codelineno-16-24" name="__codelineno-16-24" href="#__codelineno-16-24"></a>    <span class="p">},</span>
+</span><span id="__span-16-25"><a id="__codelineno-16-25" name="__codelineno-16-25" href="#__codelineno-16-25"></a>    <span class="nb">filter</span><span class="o">=</span><span class="s2">"json_get_int(data, 'age') &gt;= 30"</span><span class="p">,</span>
+</span><span id="__span-16-26"><a id="__codelineno-16-26" name="__codelineno-16-26" href="#__codelineno-16-26"></a><span class="p">)</span>
+</span><span id="__span-16-27"><a id="__codelineno-16-27" name="__codelineno-16-27" href="#__codelineno-16-27"></a><span class="c1"># result columns: id (int64), name (string), age (int64), city (string)</span>
+</span><span id="__span-16-28"><a id="__codelineno-16-28" name="__codelineno-16-28" href="#__codelineno-16-28"></a><span class="c1"># rows: Alice (30, "New York"), Carol (35, "Tokyo")</span>
+</span><span id="__span-16-29"><a id="__codelineno-16-29" name="__codelineno-16-29" href="#__codelineno-16-29"></a>
+</span><span id="__span-16-30"><a id="__codelineno-16-30" name="__codelineno-16-30" href="#__codelineno-16-30"></a><span class="c1"># Project serialized JSON text with json_extract</span>
+</span><span id="__span-16-31"><a id="__codelineno-16-31" name="__codelineno-16-31" href="#__codelineno-16-31"></a><span class="n">json_text</span> <span class="o">=</span> <span class="n">dataset</span><span class="o">.</span><span class="n">to_table</span><span class="p">(</span>
+</span><span id="__span-16-32"><a id="__codelineno-16-32" name="__codelineno-16-32" href="#__codelineno-16-32"></a>    <span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s2">"city_json"</span><span class="p">:</span> <span class="s2">"json_extract(data, '$.user.city')"</span><span class="p">}</span>
+</span><span id="__span-16-33"><a id="__codelineno-16-33" name="__codelineno-16-33" href="#__codelineno-16-33"></a><span class="p">)</span>
+</span><span id="__span-16-34"><a id="__codelineno-16-34" name="__codelineno-16-34" href="#__codelineno-16-34"></a><span class="c1"># city_json: ['"New York"', '"London"', '"Tokyo"']</span>
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Use <code>json_get_*</code> or <code>json_extract_*</code> in projections when you want native typed columns
+(<code>string</code>, <code>int64</code>, <code>double</code>, or <code>bool</code>). <code>json_extract</code> returns serialized JSON text
+(including surrounding quotes for strings), while <code>json_get</code> returns raw JSONB binary
+bytes intended for chaining into nested lookups.</p>
+</div>
 <h2 id="performance-considerations">Performance Considerations<a class="headerlink" href="#performance-considerations" title="Permanent link">&para;</a></h2>
 <ol>
 <li><strong>Choose the right function</strong>: Use <code>json_get_*</code> functions for direct field access and type conversion; use <code>json_extract</code> for complex JSONPath queries.</li>
@@ -495,7 +705,6 @@ index shown above and query with <code>json_get_*</code> or <code>json_extract</
 <ul>
 <li>JSONPath support follows standard JSONPath syntax but may not support all advanced features</li>
 <li>Large JSON documents may impact query performance</li>
-<li>JSON functions are currently only available for filtering, not for projection in query results</li>
 </ul>
       </article>
 
@@ -527,6 +736,7 @@ index shown above and query with <code>json_get_*</code> or <code>json_extract</
       <a class="ld-toc__h3" href="#working-with-nested-json">Working with Nested JSON</a>
       <a class="ld-toc__h3" href="#combining-json-with-other-data-types">Combining JSON with Other Data Types</a>
       <a class="ld-toc__h3" href="#handling-arrays-in-json">Handling Arrays in JSON</a>
+      <a class="ld-toc__h3" href="#projecting-json-fields">Projecting JSON Fields</a>
       <a class="ld-toc__h2" href="#performance-considerations">Performance Considerations</a>
       <a class="ld-toc__h2" href="#integration-with-datafusion">Integration with DataFusion</a>
       <a class="ld-toc__h2" href="#limitations">Limitations</a>

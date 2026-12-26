@@ -36,7 +36,7 @@
     <nav class="ld-topnav" aria-label="Sections">
       <a class="ld-toptab" href="../..">Home</a>
       <a class="ld-toptab" href="../../quickstart/">Getting Started</a>
-      <a class="ld-toptab" href="../../guide/read_and_write/">User Guide</a>
+      <a class="ld-toptab" href="../../guide/spark/">User Guide</a>
       <a class="ld-toptab" href="../../format/">Specification</a>
       <a class="ld-toptab" href="../../examples/python/llm_dataset_creation/">Examples</a>
       <a class="ld-toptab" href="../../integrations/">Integrations</a>
@@ -114,6 +114,8 @@
         
     <a href="../project-specific/lance/python/">Python</a>
         
+    <a href="../project-specific/lance/java/">Java</a>
+        
     <a href="../project-specific/lance/docs/">Docs</a>
       </div>
     </details>
@@ -176,8 +178,9 @@ Patch releases should only contain critical fixes for cases such as security vul
 major performance regressions, or reverts of unintended breaking changes.
 Any fixes applied in a patch release should have corresponding fixes applied to the main branch.
 It is strongly discouraged to continue adding patch releases to old versions.</p>
-<p>For major version releases, it is recommended to include a migration guide for users to understand how to
-handle any breaking changes introduced in the major version.</p>
+<p>In Lance, PRs labeled <code>breaking-change</code> must update the <a href="../../guide/migration/">migration guide</a>
+unless they also carry <code>no-migration-needed</code>. The exemption only applies to the guide.
+The breaking change still counts toward the version bump.</p>
 <h2 id="project-specific-release-process">Project Specific Release Process<a class="headerlink" href="#project-specific-release-process" title="Permanent link">&para;</a></h2>
 <p>Each project maintains its own detailed release process in a file named <code>release_process.md</code>.
 Changes to any project-specific release process are treated as normal code modifications and can be approved by a maintainer with write access.</p>
